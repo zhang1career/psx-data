@@ -52,7 +52,7 @@ class Json implements WriterInterface
             throw new InvalidDataException('Value must be an array or object');
         }
 
-        return Parser::encode($value);
+        return Parser::encode($value, JSON_THROW_ON_ERROR | JSON_UNESCAPED_SLASHES);
     }
 
     public function isContentTypeSupported(MediaType $contentType): bool
