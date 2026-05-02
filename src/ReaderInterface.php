@@ -21,6 +21,7 @@
 namespace PSX\Data;
 
 use PSX\Data\Reader\Form;
+use PSX\Data\Reader\Raw;
 use PSX\Http\MediaType;
 
 /**
@@ -33,6 +34,7 @@ use PSX\Http\MediaType;
 interface ReaderInterface
 {
     public const FORM = Reader\Form::class;
+    public const RAW = Raw::class;
     public const JSON = Reader\Json::class;
     public const MULTIPART = Reader\Multipart::class;
     public const XML = Reader\Xml::class;

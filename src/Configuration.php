@@ -79,6 +79,7 @@ class Configuration
     protected static function createDefaultReaderFactory(): ReaderFactory
     {
         $readerFactory = new ReaderFactory();
+        $readerFactory->addReader(new Reader\Raw(), 24);
         $readerFactory->addReader(new Reader\Json(), 16);
         $readerFactory->addReader(new Reader\Form(), 8);
         $readerFactory->addReader(new Reader\Multipart(), 1);
